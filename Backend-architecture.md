@@ -1,7 +1,7 @@
 ## Technology stack
 
-- python
-- django
+- [Python](https://www.python.org/)
+- [Django](https://www.djangoproject.com/)
 - [AWS Elastic Load Balancing](http://aws.amazon.com/elasticloadbalancing/)
 - [AWS ElasticBeanstalk / AWS EC2](http://aws.amazon.com/elasticbeanstalk/)
 - [PostgreSQL DataBase / AWS RDS](http://aws.amazon.com/rds/)
