@@ -8,7 +8,7 @@
 - [Redis AWS ElastiCache as message queue & caching](http://aws.amazon.com/elasticache/)
 - [Amazon S3](http://aws.amazon.com/s3/)
 
-![schema](https://dl.dropboxusercontent.com/u/28190815/Viasat.png)
+[![schema](images/schema.png)](images/schema.png)
 
 Links:
 

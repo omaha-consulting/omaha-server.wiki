@@ -2,28 +2,28 @@
 
 Open `http://your-domain.elasticbeanstalk.com/admin/`
 
-[![Login page](https://dl.dropboxusercontent.com/u/28190815/viasat/Screenshot%202014-10-24%2012.42.25.png)](https://dl.dropboxusercontent.com/u/28190815/viasat/Screenshot%202014-10-24%2012.42.25.png)
+[![Login page](images/login-page.png)](images/login-page.png)
 
 ## Dashboard
 
-[![Admin main page](https://dl.dropboxusercontent.com/u/28190815/viasat/Screenshot%202014-10-24%2012.42.42.png)](https://dl.dropboxusercontent.com/u/28190815/viasat/Screenshot%202014-10-24%2012.42.42.png)
+[![Admin main page](images/admin-main-page.png)](images/admin-main-page.png)
 
 ## Creating a new application
 
-[![Add application](https://dl.dropboxusercontent.com/u/28190815/viasat/Screenshot%202014-10-24%2012.43.53.png)](https://dl.dropboxusercontent.com/u/28190815/viasat/Screenshot%202014-10-24%2012.43.53.png)
+[![Add application](images/add-application.png)](images/add-application.png)
 
 ## Add channel
 
-[![add channel](https://dl.dropboxusercontent.com/u/28190815/viasat/Screenshot%202014-10-24%2012.44.47.png)](https://dl.dropboxusercontent.com/u/28190815/viasat/Screenshot%202014-10-24%2012.44.47.png)
+[![add channel](images/add-chanel.png)](images/add-chanel.png)
 
 ## Add platform
 
-[![add platform](https://dl.dropboxusercontent.com/u/28190815/viasat/Screenshot%202014-10-24%2012.45.00.png)](https://dl.dropboxusercontent.com/u/28190815/viasat/Screenshot%202014-10-24%2012.45.00.png)
+[![add platform](images/add-platform.png)](images/add-platform.png)
 
 ## Add one or more new Versions
 
-[![add version](https://dl.dropboxusercontent.com/u/28190815/viasat/Screenshot%202014-10-24%2012.47.20.png)](https://dl.dropboxusercontent.com/u/28190815/viasat/Screenshot%202014-10-24%2012.47.20.png)
+[![add version](images/add-version.png)](images/add-version.png)
 
 ## Versions
 
-[![versions](https://dl.dropboxusercontent.com/u/28190815/viasat/Screenshot%202014-10-24%2012.48.55.png)](https://dl.dropboxusercontent.com/u/28190815/viasat/Screenshot%202014-10-24%2012.48.55.png)
+[![versions](images/versions.png)](images/versions.png)
