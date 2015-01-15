@@ -1,0 +1,1 @@
+[REST API documentation](http://crystalnix.github.io/omaha-server/)
