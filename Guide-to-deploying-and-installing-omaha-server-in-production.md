@@ -8,7 +8,9 @@
     Your keys will look something like this:
         - Access key ID example: AKIAIOSFODNN7EXAMPLE
         - Secret access key example: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
-6. Click **Download Credentials**, and store the keys in a secure location. 
+6. Click **Download Credentials**, and store the keys in a secure location.
+
+Note: it can happened you don't have permissions to create IAM users. In this case ask your AWS administrator to create one for you and send you the keys.
 
 ## [Creating a Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-network-security.html)
 
