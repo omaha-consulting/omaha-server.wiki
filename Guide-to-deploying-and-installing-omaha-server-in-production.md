@@ -62,7 +62,7 @@ To create your key pair using the console:
     The wizard opens on the Select Engine page.
     [![Select Engine](images/guide/rds_select_type.png)](images/guide/rds_select_type.png)
 5. On the **Select Engine** page, click the PostgreSQL icon and then click the **Select** button for the PostgreSQL DB engine.
-6. On the **Specify DB Details** page, specify your DB instance information. Click **Next** when you are finished.
+6. On the **Specify DB Details** page, specify your DB instance information. You also will be asked if you're going to use the database for production purposes. In case you do, select ``MultiAZ Deployment`` option. In other case use outside of production option (answer ``No``). Click **Next** when you are finished.
     <table cellspacing="0" border="0"><colgroup><col class="col1"><col class="col2"></colgroup><thead><tr><th> For this parameter... </th><th> ...Do this: </th></tr></thead><tbody><tr><td>
     <p>
         <span class="guilabel">License Model</span>
