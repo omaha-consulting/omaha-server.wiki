@@ -295,9 +295,71 @@ To configure your cluster's advanced settings:
 - [Sentry as SaaS solution](https://www.getsentry.com/)
 - [Sentry in Docker](https://registry.hub.docker.com/u/slafs/sentry/)
 
-### Get `RAVEN_DSN`
+### Setting up a sentry server
 
-[![sentry](images/guide/sentry.png)](images/guide/sentry.png)
+**Requirements**:
+
+- Ubuntu Trusty 14.04 (LTS) (64-bit)
+- [docker](http://docker.com/)
+- [fig](http://www.fig.sh/)
+- Email account for sending messages (e.g gmail, [mailgun](http://www.mailgun.com/) or self-hosted solution)
+
+```shell
+$ curl -sSL https://get.docker.com/ubuntu/ | sudo sh
+$ sudo apt-get install python-pip
+$ sudo pip install -U fig
+```
+
+Create **~/fig.yml** file:
+
+```yml
+sentry:
+  image: slafs/sentry
+  ports:
+    - "80:9000"
+  links:
+    - redis
+    - db
+  environment:
+    SENTRY_URL_PREFIX: http://example.com
+    SECRET_KEY: 'sentry_ab!e@t8blnu0n+s=q!at%vdy54n49zm=nm2l#nuasgrrg5mcw@'
+    SENTRY_ADMIN_USERNAME: 'admin'
+    SENTRY_ADMIN_PASSWORD: 'admin'
+    SENTRY_ADMIN_EMAIL: 'admin@example.com'
+    DATABASE_URL: 'postgres://sentry:password@db_1/sentry'
+    SENTRY_REDIS_HOST: 'redis_1'
+    SENTRY_EMAIL_BACKEND: 'django.core.mail.backends.smtp.EmailBackend'
+    SENTRY_EMAIL_HOST: 'smtp.mailgun.org'
+    SENTRY_EMAIL_HOST_USER: 'postmaster@sandbox4ff2aaa88bae553f2a9281d794c80984.mailgun.org'
+    SENTRY_EMAIL_HOST_PASSWORD: '**********'
+    SENTRY_SERVER_EMAIL: 'omaha.server.sentry@sandbox4f88bae553f2a9281df2794c80984aaa.mailgun.org'
+redis:
+  image: redis
+db:
+  image: postgres
+  environment:
+    POSTGRES_USER: 'sentry'
+    POSTGRES_PASSWORD: 'password'
+```
+
+- **SENTRY_URL_PREFIX** Absolute URL to the sentry root directory. Should not include a trailing slash.
+- **SENTRY_EMAIL_HOST** The host to use for sending e-mail.
+- **SENTRY_EMAIL_HOST_USER** Username to use for the SMTP server defined in **SENTRY_EMAIL_HOST**
+- **SENTRY_EMAIL_HOST_PASSWORD** Password to use for the SMTP server defined in **SENTRY_EMAIL_HOST**. This setting is used in conjunction with **SENTRY_EMAIL_HOST_USER** when authenticating to the SMTP server.
+
+```shell
+# Start sentry server
+$ sudo fig up -d
+```
+
+1. Create a new organization
+    [![Sentry create organization](images/guide/sentry-create-new-organization.png)](images/guide/sentry-create-new-organization.png)
+2. Create a team
+    [![Sentry create team](images/guide/sentry-create-team.png)](images/guide/sentry-create-team.png)
+3. Add a project
+    [![Sentry add project](images/guide/sentry-add-project.png)](images/guide/sentry-add-project.png)
+4. Get RAVEN_DNS
+    [![Sentry get DSN](images/guide/sentry-get-dsn.png)](images/guide/sentry-get-dsn.png)
 
 ## [ebs-deploy](https://github.com/briandilley/ebs-deploy)
 
