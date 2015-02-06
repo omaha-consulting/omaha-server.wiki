@@ -522,6 +522,8 @@ More info about [**option_settings**](http://docs.aws.amazon.com/elasticbeanstal
 
 > **REQUIRED** / *OPTIONAL*
 
+- **RAVEN_DNS** for server errors
+- **RAVEN_DSN_STACKTRACE** for crash reports
 - [uWSGI Options](http://uwsgi-docs.readthedocs.org/en/latest/Options.html) & [Environment variables](http://uwsgi-docs.readthedocs.org/en/latest/Configuration.html#environment-variables)
 - [Sentry](https://github.com/getsentry/sentry)
 
