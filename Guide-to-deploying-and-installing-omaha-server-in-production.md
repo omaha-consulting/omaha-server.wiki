@@ -304,6 +304,14 @@ To configure your cluster's advanced settings:
 - [fig](http://www.fig.sh/)
 - Email account for sending messages (e.g gmail, [mailgun](http://www.mailgun.com/) or self-hosted solution)
 
+#### Mailgun
+
+1. [Create mailgun account](https://mailgun.com/signup)
+2. Get credentials
+    [![Mailgun](images/guide/mailgun.png)](images/guide/mailgun.png)
+
+
+
 ```shell
 $ curl -sSL https://get.docker.com/ubuntu/ | sudo sh
 $ sudo apt-get install python-pip
@@ -342,6 +350,8 @@ db:
     POSTGRES_PASSWORD: 'password'
 ```
 
+> sentry server will use the local database, but you can also configure settings for RDS
+
 - **SENTRY_URL_PREFIX** Absolute URL to the sentry root directory. Should not include a trailing slash.
 - **SENTRY_EMAIL_HOST** The host to use for sending e-mail.
 - **SENTRY_EMAIL_HOST_USER** Username to use for the SMTP server defined in **SENTRY_EMAIL_HOST**
@@ -365,7 +375,17 @@ $ sudo fig up -d
 
 ### Initializing the Configuration
 
+**Requirements**:
+
+- git
+- python 2.7
+- [virtualenvwrapper](http://virtualenvwrapper.readthedocs.org/)
+
 ```shell
+$ git clone https://github.com/Crystalnix/omaha-server.git
+$ cd omaha-server
+$ mkvirtualenv omaha-server
+$ pip install ebs-deploy
 $ cp ebs.config.example ebs.config
 ```
 
@@ -477,28 +497,30 @@ More info about [**option_settings**](http://docs.aws.amazon.com/elasticbeanstal
 
 | Environment variable name |    Description    |       Default value        |
 |---------------------------|-------------------|----------------------------|
-| APP_VERSION               | App version       | DEV                        |
-| DJANGO_SETTINGS_MODULE    |                   | omaha_server.settings_prod |
-| SECRET_KEY                | Django SECRET_KEY |                            |
-| HOST_NAME                 | Eb app host name  |                            |
-| DB_HOST                   | DB Host           | 127.0.0.1                  |
-| DB_USER                   | DB User           | postgres                   |
-| DB_NAME                   | DB Name           | postgres                   |
-| DB_PASSWORD               | DB Password       | ''                         |
-| DB_PORT                   | DB port           | 5432                       |
-| AWS_ACCESS_KEY_ID         | AWS Access Key    |                            |
-| AWS_SECRET_ACCESS_KEY     | AWS Secret Key    |                            |
+| *APP_VERSION*             | App version       | DEV                        |
+| *DJANGO_SETTINGS_MODULE*  |                   | omaha_server.settings_prod |
+| **SECRET_KEY**            | Django SECRET_KEY |                            |
+| **HOST_NAME**             | Eb app host name  |                            |
+| **DB_HOST**               | DB Host           | 127.0.0.1                  |
+| **DB_USER**               | DB User           | postgres                   |
+| **DB_NAME**               | DB Name           | postgres                   |
+| **DB_PASSWORD**           | DB Password       | ''                         |
+| **DB_PORT**               | DB port           | 5432                       |
+| **AWS_ACCESS_KEY_ID**     | AWS Access Key    |                            |
+| **AWS_SECRET_ACCESS_KEY** | AWS Secret Key    |                            |
 | AWS_STORAGE_BUCKET_NAME   | S3 storage bucket |                            |
-| RAVEN_DNS                 | Sentry url        |                            |
-| RAVEN_DSN_STACKTRACE      | Sentry url        | RAVEN_DNS                  |
-| REDIS_HOST                | Redis host        | 127.0.0.1                  |
-| REDIS_PORT                | Redis port        | 6379                       |
-| REDIS_DB                  | Redis db          | 1                          |
-| REDIS_STAT_PORT           | For statistics    | REDIS_PORT                 |
-| REDIS_STAT_HOST           |                   | REDIS_HOST                 |
-| REDIS_STAT_DB             |                   | 15                         |
-| UWSGI_PROCESSES           |                   |                            |
-| UWSGI_THREADS             |                   |                            |
+| **RAVEN_DNS**             | Sentry url        |                            |
+| *RAVEN_DSN_STACKTRACE*    | Sentry url        | RAVEN_DNS                  |
+| **REDIS_HOST**            | Redis host        | 127.0.0.1                  |
+| *REDIS_PORT*              | Redis port        | 6379                       |
+| *REDIS_DB*                | Redis db          | 1                          |
+| *REDIS_STAT_PORT*         | For statistics    | REDIS_PORT                 |
+| *REDIS_STAT_HOST*         |                   | REDIS_HOST                 |
+| *REDIS_STAT_DB*           |                   | 15                         |
+| *UWSGI_PROCESSES*         |                   |                            |
+| *UWSGI_THREADS*           |                   |                            |
+
+> **REQUIRED** / *OPTIONAL*
 
 - [uWSGI Options](http://uwsgi-docs.readthedocs.org/en/latest/Options.html) & [Environment variables](http://uwsgi-docs.readthedocs.org/en/latest/Configuration.html#environment-variables)
 - [Sentry](https://github.com/getsentry/sentry)
@@ -512,5 +534,6 @@ $ ebs-deploy init
 ### Deploy your application
 
 ```shell
-$ ebs-deploy deploy -e omaha-server-dev
+$ ebs-deploy deploy -e omaha-server-dev 
+# where omaha-server-dev is environment name
 ```
