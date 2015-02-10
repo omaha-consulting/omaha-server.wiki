@@ -384,6 +384,7 @@ $ sudo fig up -d
 ```shell
 $ git clone https://github.com/Crystalnix/omaha-server.git
 $ cd omaha-server
+$ sudo apt-get install virtualenvwrapper
 $ mkvirtualenv omaha-server
 $ pip install ebs-deploy
 $ cp ebs.config.example ebs.config
