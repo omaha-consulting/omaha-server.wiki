@@ -315,10 +315,10 @@ To configure your cluster's advanced settings:
 ```shell
 $ curl -sSL https://get.docker.com/ubuntu/ | sudo sh
 $ sudo apt-get install python-pip
-$ sudo pip install -U fig
+$ sudo pip install -U docker-compose
 ```
 
-Create **~/fig.yml** file:
+Create **~/docker-compose.yml** file:
 
 ```yml
 sentry:
