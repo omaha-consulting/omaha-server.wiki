@@ -301,7 +301,7 @@ To configure your cluster's advanced settings:
 
 - Ubuntu Trusty 14.04 (LTS) (64-bit)
 - [docker](http://docker.com/)
-- [fig](http://www.fig.sh/)
+- [docker-compose](https://docs.docker.com/compose/install/)
 - Email account for sending messages (e.g gmail, [mailgun](http://www.mailgun.com/) or self-hosted solution)
 
 #### Mailgun
@@ -359,7 +359,7 @@ db:
 
 ```shell
 # Start sentry server
-$ sudo fig up -d
+$ sudo docker-compose up -d
 ```
 
 1. Create a new organization
