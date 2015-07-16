@@ -10,6 +10,10 @@
 
 [![schema](images/schema.png)](images/schema.png)
 
+## Security
+
+[![security schema](images/omaha-server-security.png)](images/omaha-server-security.png)
+
 Links:
 
 - [Availability & Scalability with Elastic Load Balancing](http://www.slideshare.net/AmazonWebServices/availability-scalability-with-elastic-load-balancing-route-53-cpn204-aws-reinvent-2013)
