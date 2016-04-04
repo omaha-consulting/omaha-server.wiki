@@ -13,13 +13,13 @@ The data  is represented in two different ways:
 
 ##### Storage limits:
 
-The Storage Monitoring provides an ability to set logical limits for storage. All available settings  can be found  on the “Preferences” page. The Omaha server launches tasks checking such limits by a schedule described in the CELERYBEAT_SCHEDULE parameter in the settings.py file. Each task is executed  every 10 minutes by default.
+The Storage Monitoring provides an ability to set logical limits for storage. All available settings  can be found  on the “Preferences” page. The Omaha server launches tasks checking such limits by a schedule described in the CELERYBEAT_SCHEDULE parameter in the settings.py file. 
 
 List of tasks:	
 
-  - Deletion of crashes and feedbacks older than X days.
-  - Deletion of crashes and feedbacks until the size of storage reaches X Gb.  (Tasks are performed sequentially for each type of object).
-  - Deletion of crash duplicates. It removes all crashes with the same signature except X of the most recent.
+  - Deletion of crashes and feedbacks older than X days. Task is executed every 24 hours by default.
+  - Deletion of crashes and feedbacks until the size of storage reaches X Gb.  (Tasks are performed sequentially for each type of object). Task is executed every 60 minutes by default.
+  - Deletion of crash duplicates. It removes all crashes with the same signature except X of the most recent. Task is executed every 24 hours by default.
   - Calculation of  space usage. It saves the results in  cache storage. Also, it checks size limits and produces Sentry notifications when a limit is exceeded.
 
 Please, pay attention  to the fact that all these limits are logical,  this means that they can be exceeded for some time until a scheduled task does its job. So, it won’t save you from a problem of  disk overflow. But since that S3 doesn’t have formal size limits, this function could help you to save money.
@@ -44,8 +44,8 @@ If a condition isn’t set, it means an unnecessary step will be skipped.
 
 ##### Sentry notifications.
 
-All Sentry notifications that are associated with the Storage Monitoring have the [Limitation] prefix that allows the  filtering and managing  of such notifications. Each notification has a unique signature (new events produce separate e-mails) and contains the following  information:
+All Sentry notifications that are associated with the Storage Monitoring have the [Limitation] prefix that allows the  filtering and managing  of such notifications. Each notification has a unique signature (new events produce separate e-mails) and contains the link to Splunk Server. 
 
-  - the  type of deleted objects,
-  - the  number of deleted objects,
-  - the  full size of a cleared space.
+##### Cleanup logs on Splunk.
+
+On Splunk you can see the details of each deleted element(such as creation data, id, signature and etc.) and the general information about this cleanup task(such as size, count, reason of deletion and etc.).
