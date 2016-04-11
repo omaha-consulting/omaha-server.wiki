@@ -48,4 +48,4 @@ All Sentry notifications that are associated with the Storage Monitoring have th
 
 ##### Cleanup logs on Splunk.
 
-On Splunk you can see the details of each deleted element(such as creation data, id, signature and etc.) and the general information about this cleanup task(such as size, count, reason of deletion and etc.).
+Splunk entries contain information about each removed elements (particularly its creation date, id, signature and etc.) and a general information about the cleanup task (e.g. a reason of deletion, amount of removed files, etc.).
