@@ -23,9 +23,9 @@
 [urls]: https://github.com/Crystalnix/omaha-server/wiki/Urls
 [partial]: https://github.com/Crystalnix/omaha-server/wiki/Partial-updates
 
-[aws]: https://github.com/Crystalnix/omaha-server/wiki/Guide-to-deploying-and-installing-omaha-server-in-production
-[https]: https://github.com/Crystalnix/omaha-server/wiki/HTTPS
-[ssl]: https://github.com/Crystalnix/omaha-server/wiki/SSL-Certificate-for-Elastic-Load-Balancing
-[ssl2]: https://github.com/Crystalnix/omaha-server/wiki/Update-an-SSL-Certificate-for-a-Load-Balancer
+[aws]: https://github.com/Crystalnix/omaha-server/wiki/aws/Guide-to-deploying-and-installing-omaha-server-in-production
+[https]: https://github.com/Crystalnix/omaha-server/wiki/aws/HTTPS
+[ssl]: https://github.com/Crystalnix/omaha-server/wiki/aws/SSL-Certificate-for-Elastic-Load-Balancing
+[ssl2]: https://github.com/Crystalnix/omaha-server/wiki/aws/Update-an-SSL-Certificate-for-a-Load-Balancer
 
 [rest]: https://github.com/Crystalnix/omaha-server/wiki/REST-API
