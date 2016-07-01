@@ -13,7 +13,7 @@
 
 [REST API][rest]
 
-[home]: https://github.com/myproject/wiki/Home
+[home]: https://github.com/Crystalnix/omaha-server/wiki/Home
 [backend]: https://github.com/Crystalnix/omaha-server/wiki/Backend-architecture
 
 [functions]: https://github.com/Crystalnix/omaha-server/wiki/How-to-Use-the-Admin-Panel
