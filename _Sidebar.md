@@ -1,8 +1,9 @@
 [Overview][home]
 * [Backend architecture][backend]
 
-[Functions][functions]
+[Features][features]
 * [How to add an application][new_application]
+* [Partial updates][partial]
 * [Storage monitoring][monitoring]
 * [URLs][urls]
 
@@ -16,10 +17,11 @@
 [home]: https://github.com/Crystalnix/omaha-server/wiki/Home
 [backend]: https://github.com/Crystalnix/omaha-server/wiki/Backend-architecture
 
-[functions]: https://github.com/Crystalnix/omaha-server/wiki/How-to-Use-the-Admin-Panel
+[features]: https://github.com/Crystalnix/omaha-server/wiki/How-to-Use-the-Admin-Panel
 [new_application]: https://github.com/Crystalnix/omaha-server/wiki/How-to-Use-the-Admin-Panel
 [monitoring]: https://github.com/Crystalnix/omaha-server/wiki/Storage-Monitoring
 [urls]: https://github.com/Crystalnix/omaha-server/wiki/Urls
+[partial]: https://github.com/Crystalnix/omaha-server/wiki/Partial-updates
 
 [aws]: https://github.com/Crystalnix/omaha-server/wiki/Guide-to-deploying-and-installing-omaha-server-in-production
 [https]: https://github.com/Crystalnix/omaha-server/wiki/HTTPS
