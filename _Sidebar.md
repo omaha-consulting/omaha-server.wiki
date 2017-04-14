@@ -11,6 +11,7 @@
 * [How to enable https][https]
 * [SSL Certificate for Elastic Load Balancing][ssl]
 * [Update an SSL Certificate for a Load Balancer][ssl2]
+* [Recommendations for AWS monitoring][aws_monitoring]
 
 [REST API][rest]
 
@@ -27,5 +28,6 @@
 [https]: https://github.com/Crystalnix/omaha-server/wiki/HTTPS
 [ssl]: https://github.com/Crystalnix/omaha-server/wiki/SSL-Certificate-for-Elastic-Load-Balancing
 [ssl2]: https://github.com/Crystalnix/omaha-server/wiki/Update-an-SSL-Certificate-for-a-Load-Balancer
+[aws_monitoring]: https://github.com/Crystalnix/omaha-server/wiki/AWS-Monitoring
 
 [rest]: https://github.com/Crystalnix/omaha-server/wiki/REST-API
