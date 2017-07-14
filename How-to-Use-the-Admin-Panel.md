@@ -95,7 +95,7 @@ where
 * **Successsaction (optional)** is a fixed string denoting some action to take in response to a successful install. One of: "default", "exitsilently" and "exitsilentlyonlaunchcmd".
 * **Other attributes** are additional attributes which will be passed in the Action tag.
 
-Also you can set up partial updates, you can read about it on the [Add partial update page](../Partial-updates/).
+Also you can set up partial updates, you can read about it on the [Add partial update page](Partial-updates/).
 
 ## Distribution of Mac applications
 
