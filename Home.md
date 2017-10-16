@@ -10,3 +10,6 @@ Main functions of Omaha-server are the following:
 * Partial updates
 * API to upload feedbacks and information about crashes
 * Internal monitoring dashboard
+
+Not implemented omaha protocols features:
+* Code Red
