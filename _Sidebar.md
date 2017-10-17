@@ -18,7 +18,7 @@
 [home]: https://github.com/Crystalnix/omaha-server/wiki/Home
 [backend]: https://github.com/Crystalnix/omaha-server/wiki/Backend-architecture
 
-[features]: https://github.com/Crystalnix/omaha-server/wiki/How-to-Use-the-Admin-Panel
+[features]: https://github.com/Crystalnix/omaha-server/wiki/How-to-Use-Omaha-Server-Admin-Panel
 [new_application]: https://github.com/Crystalnix/omaha-server/wiki/How-to-Use-the-Admin-Panel
 [monitoring]: https://github.com/Crystalnix/omaha-server/wiki/Storage-Monitoring
 [urls]: https://github.com/Crystalnix/omaha-server/wiki/Urls
