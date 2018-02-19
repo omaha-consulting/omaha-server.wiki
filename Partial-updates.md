@@ -7,7 +7,7 @@ The n% users is calculated based on active users for a particular period of time
 
 * _Start date_: is a commencement of a rolling out.
 
-* _End date_: is a date when a partial update ends and the version will be distributed to all users.
+* _End date_: is a date when a partial update ends and the version won't be distributed.
 
 * _Exclude new users_: if it has the enabled value, the version will be distributed to only existing users.
 
