@@ -1,0 +1,1 @@
+https://techlogic.online/how-to-renew-godaddy-ssl-with-amazon-elastic-load-balancer-elb/
